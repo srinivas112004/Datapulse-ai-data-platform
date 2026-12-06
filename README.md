@@ -274,18 +274,9 @@ Tests cover:
 
 ---
 
-## 14. Capturing Screenshots for Your Mentor Demo
 
-After loading the UCI Online Retail dataset and running the ETL pipeline:
-1. Capture **Overview Dashboard** showing KPI cards and Monthly Revenue trend.
-2. Capture **ETL Pipeline** showing Extracted / Cleaned / Rejected / Loaded counts and duration.
-3. Capture **Data Quality Report** showing Sales vs. Cancellations vs. Returns and rejection reasons.
-4. Capture **AI Data Assistant** showing a question, the validated SQL query, result table, and Gemini explanation.
-5. Capture **Sales Forecasting** showing Actual vs. Predicted holdout validation, MAE/RMSE vs. baseline, and the 30-day forecast band.
 
----
-
-## 15. Future Enhancements
+## 14. Future Enhancements
 
 - User authentication and role-based workspace isolation.
 - Automated scheduled incremental ingestion (e.g., daily S3/webhook sync).
